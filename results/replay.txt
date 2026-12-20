@@ -1,0 +1,4 @@
+Input: b'CFG1A\x00'
+fixed= False ZeroDivisionError division by zero
+fixed= True ValueError empty average
+check_record(fixed=True): None

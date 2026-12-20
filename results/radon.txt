@@ -1,0 +1,7 @@
+targets.py
+    F 3:0 parse_record - C (11)
+    F 25:0 check_record - A (2)
+idna_target.py
+    F 3:0 check_idna - A (2)
+targets.py - A (62.95)
+idna_target.py - A (100.00)

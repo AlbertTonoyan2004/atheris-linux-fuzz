@@ -1,0 +1,1 @@
+{"calls": 9304, "seconds": 0.027500289000016664, "finding": {"exception": "ZeroDivisionError", "calls": 9304, "seconds": 0.0263243040000134, "message": "division by zero"}}

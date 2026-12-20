@@ -1,0 +1,21 @@
+INFO: Instrumenting targets
+INFO: Using built-in libfuzzer
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 11
+INFO:        3 files found in /workspace/scratch/8596b0306a5e/atheris-linux-fuzz/runs_final/record-coverage-atheris-11/corpus
+INFO: seed corpus: files: 3 min: 7b max: 8b total: 23b rss: 45Mb
+#4	INITED cov: 19 ft: 19 corp: 3/23b exec/s: 0 rss: 45Mb
+#5	NEW    cov: 21 ft: 21 corp: 4/27b lim: 8 exec/s: 0 rss: 45Mb L: 4/8 MS: 1 EraseBytes-
+#6	NEW    cov: 22 ft: 22 corp: 5/35b lim: 8 exec/s: 0 rss: 45Mb L: 8/8 MS: 1 CopyPart-
+#57	NEW    cov: 23 ft: 23 corp: 6/42b lim: 8 exec/s: 0 rss: 45Mb L: 7/8 MS: 1 ChangeBit-
+#310	REDUCE cov: 23 ft: 23 corp: 6/39b lim: 8 exec/s: 0 rss: 45Mb L: 1/8 MS: 3 ChangeByte-ShuffleBytes-CrossOver-
+#727	REDUCE cov: 23 ft: 23 corp: 6/38b lim: 11 exec/s: 0 rss: 45Mb L: 7/8 MS: 2 ChangeBinInt-EraseBytes-
+#1093	REDUCE cov: 23 ft: 23 corp: 6/36b lim: 14 exec/s: 0 rss: 45Mb L: 6/8 MS: 1 EraseBytes-
+#2110	NEW    cov: 23 ft: 25 corp: 7/43b lim: 21 exec/s: 0 rss: 45Mb L: 7/8 MS: 2 CMP-EraseBytes- DE: "\001\000"-
+#3166	NEW    cov: 23 ft: 26 corp: 8/49b lim: 29 exec/s: 0 rss: 45Mb L: 6/8 MS: 1 EraseBytes-
+#4273	NEW    cov: 23 ft: 28 corp: 9/64b lim: 38 exec/s: 0 rss: 45Mb L: 15/15 MS: 2 ChangeBit-InsertRepeatedBytes-
+#9304	REDUCE cov: 24 ft: 29 corp: 10/70b lim: 64 exec/s: 0 rss: 45Mb L: 6/15 MS: 1 EraseBytes-
+Done 10000 in 0 second(s)

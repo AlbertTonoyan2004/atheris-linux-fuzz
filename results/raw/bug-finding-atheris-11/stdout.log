@@ -1,0 +1,44 @@
+INFO: Instrumenting targets
+INFO: Using built-in libfuzzer
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 11
+INFO:        3 files found in /workspace/scratch/8596b0306a5e/atheris-linux-fuzz/runs_final/bug-finding-atheris-11/corpus
+INFO: seed corpus: files: 3 min: 7b max: 8b total: 23b rss: 37Mb
+#4	INITED cov: 18 ft: 18 corp: 3/23b exec/s: 0 rss: 38Mb
+#5	NEW    cov: 20 ft: 20 corp: 4/27b lim: 8 exec/s: 0 rss: 38Mb L: 4/8 MS: 1 EraseBytes-
+#6	NEW    cov: 21 ft: 21 corp: 5/35b lim: 8 exec/s: 0 rss: 38Mb L: 8/8 MS: 1 CopyPart-
+#57	NEW    cov: 22 ft: 22 corp: 6/42b lim: 8 exec/s: 0 rss: 38Mb L: 7/8 MS: 1 ChangeBit-
+#310	REDUCE cov: 22 ft: 22 corp: 6/39b lim: 8 exec/s: 0 rss: 38Mb L: 1/8 MS: 3 ChangeByte-ShuffleBytes-CrossOver-
+#727	REDUCE cov: 22 ft: 22 corp: 6/38b lim: 11 exec/s: 0 rss: 38Mb L: 7/8 MS: 2 ChangeBinInt-EraseBytes-
+#1093	REDUCE cov: 22 ft: 22 corp: 6/36b lim: 14 exec/s: 0 rss: 38Mb L: 6/8 MS: 1 EraseBytes-
+#2110	NEW    cov: 22 ft: 24 corp: 7/43b lim: 21 exec/s: 0 rss: 38Mb L: 7/8 MS: 2 CMP-EraseBytes- DE: "\001\000"-
+#3166	NEW    cov: 22 ft: 25 corp: 8/49b lim: 29 exec/s: 0 rss: 38Mb L: 6/8 MS: 1 EraseBytes-
+#4273	NEW    cov: 22 ft: 27 corp: 9/64b lim: 38 exec/s: 0 rss: 38Mb L: 15/15 MS: 2 ChangeBit-InsertRepeatedBytes-
+
+ === Uncaught Python exception: ===
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/scratch/8596b0306a5e/atheris-linux-fuzz/worker.py", line 46, in one_input
+    targets.check_record(data, fixed=args.target != "bug")
+  File "/workspace/scratch/8596b0306a5e/atheris-linux-fuzz/targets.py", line 27, in check_record
+    parse_record(data, fixed=fixed)
+  File "/workspace/scratch/8596b0306a5e/atheris-linux-fuzz/targets.py", line 14, in parse_record
+    return sum(values) / count  # controlled defect if fixed=False
+           ~~~~~~~~~~~~^~~~~~~
+ZeroDivisionError: division by zero
+
+==57== ERROR: libFuzzer: fuzz target exited
+SUMMARY: libFuzzer: fuzz target exited
+MS: 1 EraseBytes-; base unit: f5d30496ad45d1c0bee051dd5958d6fd775cda4c
+0x43,0x46,0x47,0x31,0x41,0x0,
+CFG1A\000
+artifact_prefix='/workspace/scratch/8596b0306a5e/atheris-linux-fuzz/runs_final/bug-finding-atheris-11/'; Test unit written to /workspace/scratch/8596b0306a5e/atheris-linux-fuzz/runs_final/bug-finding-atheris-11/crash-a41903de658efe310a115329d09e3942ca95add5
+Base64: Q0ZHMUEA
+stat::number_of_executed_units: 9304
+stat::average_exec_per_sec:     0
+stat::new_units_added:          9
+stat::slowest_unit_time_sec:    0
+stat::peak_rss_mb:              38

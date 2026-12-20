@@ -1,0 +1,21 @@
+INFO: Instrumenting targets
+INFO: Using built-in libfuzzer
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 47
+INFO:        3 files found in /workspace/scratch/8596b0306a5e/atheris-linux-fuzz/runs_final/record-speed-atheris-47/corpus
+INFO: seed corpus: files: 3 min: 7b max: 8b total: 23b rss: 37Mb
+#4	INITED cov: 19 ft: 19 corp: 3/23b exec/s: 0 rss: 38Mb
+#5	NEW    cov: 21 ft: 21 corp: 4/30b lim: 8 exec/s: 0 rss: 38Mb L: 7/8 MS: 1 ChangeBinInt-
+#13	REDUCE cov: 21 ft: 21 corp: 4/29b lim: 8 exec/s: 0 rss: 38Mb L: 6/8 MS: 3 ChangeByte-ChangeByte-EraseBytes-
+#60	NEW    cov: 22 ft: 22 corp: 5/37b lim: 8 exec/s: 0 rss: 38Mb L: 8/8 MS: 2 InsertByte-CopyPart-
+#61	NEW    cov: 23 ft: 23 corp: 6/44b lim: 8 exec/s: 0 rss: 38Mb L: 7/8 MS: 1 ChangeBit-
+#92	REDUCE cov: 23 ft: 23 corp: 6/42b lim: 8 exec/s: 0 rss: 38Mb L: 4/8 MS: 1 EraseBytes-
+#178	REDUCE cov: 23 ft: 23 corp: 6/41b lim: 8 exec/s: 0 rss: 38Mb L: 3/8 MS: 1 EraseBytes-
+#261	REDUCE cov: 23 ft: 23 corp: 6/40b lim: 8 exec/s: 0 rss: 38Mb L: 2/8 MS: 3 CrossOver-InsertByte-EraseBytes-
+#645	REDUCE cov: 23 ft: 23 corp: 6/39b lim: 11 exec/s: 0 rss: 38Mb L: 1/8 MS: 4 CrossOver-ChangeASCIIInt-ChangeBinInt-EraseBytes-
+#761	REDUCE cov: 23 ft: 23 corp: 6/37b lim: 11 exec/s: 0 rss: 38Mb L: 6/8 MS: 1 EraseBytes-
+#8613	NEW    cov: 23 ft: 25 corp: 7/46b lim: 64 exec/s: 0 rss: 38Mb L: 9/9 MS: 2 ChangeBinInt-InsertByte-
+Done 10000 in 0 second(s)
