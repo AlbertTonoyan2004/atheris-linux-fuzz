@@ -71,29 +71,6 @@ PY
 ```
 Ожидается ZeroDivisionError для дефектного варианта и штатный ValueError для исправленного.
 
-## 5. Загрузка на GitHub
-
-Распакуйте архив и откройте терминал в папке atheris-linux-fuzz. Войдите в GitHub, нажмите New repository и введите имя **atheris-linux-fuzz**. Создайте пустой репозиторий (не добавляйте автоматически README, .gitignore или лицензию, поскольку эти файлы могут различаться в локальной и удалённой истории). Выберите публичный или приватный доступ в соответствии с требованиями кафедры. Проверьте содержимое перед публикацией: не публикуйте личные данные, токены, конфигурации с паролями и лишние файлы.
-
-```bash
-git init
-git branch -M main
-git add .
-git status
-git commit -m "Initial Atheris fuzzing benchmark"
-git remote add origin https://github.com/AlbertTonoyan2004/atheris-linux-fuzz.git
-git push -u origin main
-```
-
-Если Git требует авторство, задайте имя и email своего аккаунта через `git config user.name` и `git config user.email`. При запросе авторизации используйте GitHub CLI (`gh auth login`) или настроенный credential manager/SSH; пароль GitHub не используется для HTTPS push. Не помещайте токен в файлы. Если origin уже существует, выполните `git remote -v` и проверьте адрес перед сменой.
-
-Проверьте страницу https://github.com/AlbertTonoyan2004/atheris-linux-fuzz только после создания и загрузки. Ссылка не считается действующей до публикации. В README уже есть описание проекта; папка results содержит проверяемые измерения. Для следующих изменений:
-
-```bash
-git add .
-git commit -m "Update experiment results"
-git push
-```
 
 ## Структура
 
